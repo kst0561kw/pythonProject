@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI 데이터 전문가 포트폴리오</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #000;
+            color: #fff;
+            scroll-behavior: smooth;
+        }
+        .container {
+            max-width: 900px;
+            margin: auto;
+            padding: 2rem;
+        }
+        .content-section {
+            padding: 4rem 0;
+            text-align: center;
+        }
+        h1 {
+            font-size: 4rem;
+            font-weight: 700;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+            margin-bottom: 2rem;
+        }
+        h2 {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 2rem;
+        }
+        p {
+            font-size: 1.25rem;
+            max-width: 800px;
+            line-height: 1.6;
+            background: rgba(0,0,0,0.5);
+            padding: 1.5rem;
+            border-radius: 1rem;
+            margin: 0 auto 2rem auto;
+        }
+        .skill-badge {
+            background-color: #1a202c;
+            color: #4fd1c5;
+            padding: 0.5rem 1rem;
+            border-radius: 9999px;
+            font-weight: 700;
+            font-size: 0.875rem;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+            transition: transform 0.2s ease;
+        }
+        .skill-badge:hover {
+            transform: translateY(-2px);
+        }
+        .project-card {
+            background-color: #1a202c;
+            border-radius: 1rem;
+            padding: 2rem;
+            text-align: left;
+            box-shadow: 0 10px 15px rgba(0, 0, 0, 0.5);
+            transition: transform 0.3s ease;
+        }
+        .project-card:hover {
+            transform: translateY(-5px);
+        }
+        .project-card h3 {
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+            color: #90cdf4;
+        }
+        .project-card p {
+            background: transparent;
+            padding: 0;
+            margin: 0;
+        }
+        
+        /* 모바일 최적화 */
+        @media (max-width: 768px) {
+            h1 { font-size: 2.5rem; }
+            h2 { font-size: 1.75rem; }
+            p { font-size: 1rem; padding: 1rem; }
+        }
+    </style>
+</head>
+<body class="bg-gray-900">
+
+    <!-- 상단 내비게이션 바 -->
+    <nav class="sticky top-0 z-50 bg-gray-900 bg-opacity-75 backdrop-blur-md">
+        <div class="container flex justify-center py-4 space-x-8">
+            <a href="#intro" class="text-lg font-semibold text-white hover:text-cyan-400 transition-colors duration-300">소개</a>
+            <a href="#skills" class="text-lg font-semibold text-white hover:text-cyan-400 transition-colors duration-300">기술 스택</a>
+            <a href="#projects" class="text-lg font-semibold text-white hover:text-cyan-400 transition-colors duration-300">프로젝트</a>
+            <a href="#contact" class="text-lg font-semibold text-white hover:text-cyan-400 transition-colors duration-300">연락처</a>
+        </div>
+    </nav>
+
+    <main class="container">
+        <!-- 1. 소개 섹션 (기존 내용) -->
+        <header id="intro" class="content-section">
+            <h1>AI 데이터 전문가, 우주를 향해 나아가다</h1>
+            <p>
+                우주 탐사는 인류에게 중요한 도전입니다. 이 일을 잘하려면 아주 많은 데이터가 필요합니다. AI 데이터 전문가는 이 데이터를 분석해서 우주선이 가는 길을 더 좋게 만들고, 행성에 어떤 자원이 있는지 찾고, 위험한 상황에 대비하는 중요한 역할을 합니다.
+            </p>
+            <!-- 여기에 이메일과 전화번호를 추가했습니다. -->
+            <div class="mt-8">
+                <p class="text-lg font-medium text-gray-300 !bg-transparent !p-0">
+                    Email: kst0561@kw.gmail
+                </p>
+                <p class="text-lg font-medium text-gray-300 !bg-transparent !p-0">
+                    Phone: 010-1234-5678
+                </p>
+            </div>
+        </header>
+
+        <!-- 2. 기술 스택 섹션 -->
+        <section id="skills" class="content-section">
+            <h2 class="mb-8">기술 스택</h2>
+            <div class="flex flex-wrap justify-center gap-4">
+                <span class="skill-badge">Python</span>
+                <span class="skill-badge">Pandas</span>
+                <span class="skill-badge">NumPy</span>
+                <span class="skill-badge">Scikit-learn</span>
+                <span class="skill-badge">TensorFlow</span>
+                <span class="skill-badge">PyTorch</span>
+                <span class="skill-badge">SQL</span>
+                <span class="skill-badge">NoSQL</span>
+                <span class="skill-badge">Docker</span>
+                <span class="skill-badge">Git</span>
+            </div>
+        </section>
+
+        <!-- 3. 프로젝트 섹션 -->
+        <section id="projects" class="content-section">
+            <h2 class="mb-8">주요 프로젝트</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- 프로젝트 카드 1 -->
+                <div class="project-card">
+                    <h3>로켓 발사 성공률 예측 모델</h3>
+                    <p class="text-gray-400 mt-2">
+                        과거 발사 데이터를 기반으로 머신러닝 모델을 개발하여 로켓 발사 성공률을 예측하고, 발사 실패 요인을 분석했습니다.
+                    </p>
+                </div>
+                <!-- 프로젝트 카드 2 -->
+                <div class="project-card">
+                    <h3>화성 탐사 로봇 자율주행 알고리즘</h3>
+                    <p class="text-gray-400 mt-2">
+                        딥러닝을 활용하여 화성 지형 데이터를 분석하고, 최적의 탐사 경로를 실시간으로 탐색하는 자율주행 알고리즘을 구현했습니다.
+                    </p>
+                </div>
+                <!-- 프로젝트 카드 3 -->
+                <div class="project-card">
+                    <h3>우주 망원경 이미지 분석 시스템</h3>
+                    <p class="text-gray-400 mt-2">
+                        허블, 제임스 웹 등 우주 망원경의 방대한 이미지 데이터를 AI로 분석하여 새로운 행성과 천체를 탐색하는 시스템을 구축했습니다.
+                    </p>
+                </div>
+                <!-- 프로젝트 카드 4 -->
+                <div class="project-card">
+                    <h3>우주 쓰레기 궤도 예측 및 회피 시스템</h3>
+                    <p class="text-gray-400 mt-2">
+                        위성 및 우주 쓰레기 데이터를 분석하여 궤도를 예측하고, 충돌을 회피하는 실시간 경보 시스템을 개발했습니다.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. 연락처 섹션 -->
+        <section id="contact" class="content-section">
+            <h2 class="mb-8">연락처</h2>
+            <p class="!bg-transparent !p-0">
+                더 자세한 이야기는 아래 채널을 통해 문의해주세요.
+            </p>
+            <div class="flex flex-wrap justify-center gap-6 text-xl">
+                <a href="mailto:kst0561@naver.com" class="text-cyan-400 hover:text-white transition-colors duration-300">이메일</a>
+                <a href="tel:010-1234-5678" class="text-cyan-400 hover:text-white transition-colors duration-300">010-1234-5678</a>
+                <a href="#" class="text-cyan-400 hover:text-white transition-colors duration-300">LinkedIn</a>
+                <a href="#" class="text-cyan-400 hover:text-white transition-colors duration-300">GitHub</a>
+            </div>
+        </section>
+    </main>
+
+</body>
+</html>
